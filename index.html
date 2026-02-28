@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha Verification</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Captcha Form</h2>
+
+        <form id="myForm">
+            <input type="text" id="UserName" placeholder="Enter Name" required>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <div id="captchaSection" class="hidden">
+                 <div class="captcha-box" id="captchaText"></div>
+                <input type="text" id="captchaInput" placeholder="Enter Captcha">
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
